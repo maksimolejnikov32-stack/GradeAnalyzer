@@ -19,7 +19,7 @@ public class RiskModel {
         double last = s.semesterAverage(s.semesterCount() - 1);
         double trend = (Double.isNaN(first) || Double.isNaN(last)) ? 0 : last - first;
 
-        return avg < THRESHOLD_AVG || trend < THRESHOLD_TREND;
+        return avg < THRESHOLD_AVG && trend < THRESHOLD_TREND;
     }
 
     public double[] evaluate(GradeJournal journal) {

@@ -1,4 +1,4 @@
-package gradeanalyzer;
+package gradeanalyzer.report;
 
 import gradeanalyzer.data.CsvLoader;
 import gradeanalyzer.data.SyntheticDataGenerator;
